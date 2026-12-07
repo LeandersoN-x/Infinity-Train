@@ -30,5 +30,6 @@ void main() {
         fog = 1.0;
     }
 
+    // Mistura a cena com uma cor uniforme conforme distância e profundidade.
     FragColor = vec4(mix(color, fogColor, clamp(fog, 0.0, 1.0)), 1.0);
 }

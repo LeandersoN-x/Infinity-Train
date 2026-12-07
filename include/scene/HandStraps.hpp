@@ -4,7 +4,7 @@
 
 namespace HandStraps {
 
-// Tubulações cinzas no teto e alças de borracha penduradas.
+// Interface da montagem dos trilhos e alças suspensas.
 void addRailsAndStraps(MeshData& mesh);
 
 }

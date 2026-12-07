@@ -6,6 +6,8 @@
 
 namespace Materials {
 
+// Catálogo de materiais, regiões do atlas e resposta óptica no shader.
+
 enum Id : int {
     WallPaint = 0,
     Metal,

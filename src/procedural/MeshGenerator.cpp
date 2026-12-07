@@ -21,7 +21,6 @@ void MeshData::appendBox(const glm::vec3& center,
     const unsigned int base = static_cast<unsigned int>(vertices.size());
     const float materialId = static_cast<float>(material);
 
-    // Deslocamento por caixa para que peças iguais não repitam o mesmo padrão.
     const glm::vec2 seed(center.x * 0.37f + center.z * 0.11f, center.y * 0.41f);
 
     struct Face {
@@ -53,3 +52,5 @@ void MeshData::appendBox(const glm::vec3& center,
         });
     }
 }
+
+// Cria caixas com vértices posicionais, normais, UVs e material.

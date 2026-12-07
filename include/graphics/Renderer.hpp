@@ -10,7 +10,7 @@
 #include "graphics/RenderSettings.hpp"
 #include "graphics/Shader.hpp"
 
-// Pipeline: cena em FBO de baixa resolução -> neblina -> pós-processamento -> tela.
+// Interface do pipeline de cena, neblina e pós-processamento.
 class Renderer {
 public:
     explicit Renderer(const RenderSettings& settings);

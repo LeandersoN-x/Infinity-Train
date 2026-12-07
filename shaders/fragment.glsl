@@ -23,6 +23,7 @@ uniform float lightAttenuation;
 uniform float ambientLevel;
 uniform float time;
 
+// Texturiza materiais, calcula luzes, vidro, emissão e oclusão da cena.
 void main() {
     int material = clamp(int(vMaterial + 0.5), 0, 11);
     vec3 N = normalize(vNormal);

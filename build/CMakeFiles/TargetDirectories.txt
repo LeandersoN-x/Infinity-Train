@@ -1,0 +1,3 @@
+/home/leanderson/Downloads/Infinity-Train/build/CMakeFiles/InfinityTrain.dir
+/home/leanderson/Downloads/Infinity-Train/build/CMakeFiles/edit_cache.dir
+/home/leanderson/Downloads/Infinity-Train/build/CMakeFiles/rebuild_cache.dir

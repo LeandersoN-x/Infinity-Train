@@ -7,6 +7,7 @@
 #include "graphics/GpuMesh.hpp"
 #include "procedural/MeshGenerator.hpp"
 
+// Interface do modelo completo do vagão e suas malhas separadas.
 class Train {
 public:
     Train() = default;

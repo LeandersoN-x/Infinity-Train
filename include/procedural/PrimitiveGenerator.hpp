@@ -26,7 +26,6 @@ void appendCurvedStrap(MeshData& mesh,
                        const glm::vec3& color,
                        int material);
 
-// Elipsoide suave, útil para almofadas, braços arredondados e detalhes orgânicos.
 void appendEllipsoid(MeshData& mesh,
                      const glm::vec3& center,
                      const glm::vec3& radii,
@@ -35,3 +34,5 @@ void appendEllipsoid(MeshData& mesh,
                      const glm::vec3& color,
                      int material);
 }
+
+// Interface das formas 3D usadas pela construção da cena.

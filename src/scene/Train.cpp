@@ -55,7 +55,6 @@ void Train::addInterior() {
     const glm::vec3 grime(0.025f, 0.024f, 0.020f);
     const glm::vec3 rust(0.12f, 0.055f, 0.025f);
 
-    // Marcas de água e sujeira que quebram superfícies perfeitamente limpas.
     for (float z : {-8.2f, -5.2f, -2.2f, 0.8f, 3.8f}) {
         opaque_.appendBox({-1.96f, 1.55f, z}, {0.012f, 0.75f, 0.035f}, grime, Materials::Grime);
         opaque_.appendBox({ 1.96f, 1.55f, z}, {0.012f, 0.75f, 0.035f}, grime, Materials::Grime);
@@ -71,7 +70,7 @@ void Train::addInterior() {
     opaque_.appendBox({-0.55f, 0.015f, -4.8f}, {0.28f, 0.008f, 0.75f}, grime, Materials::Grime);
     opaque_.appendBox({ 0.42f, 0.015f, -1.6f}, {0.18f, 0.008f, 1.05f}, grime, Materials::Grime);
 
-    // Painéis e ranhuras no piso: quebram a superfície excessivamente lisa.
+    // Painéis e ranhuras no piso.
     for (float x : {-1.15f, -0.38f, 0.38f, 1.15f}) {
         opaque_.appendBox({x, 0.018f, -2.5f},
                           {0.018f, 0.008f, 14.8f}, grime, Materials::Grime);
@@ -89,7 +88,7 @@ void Train::addInterior() {
                           {0.015f, 0.30f, 0.16f}, grime, Materials::Grime);
     }
 
-    // Porta escurecida no fundo e sinalização de emergência quase apagada.
+    // Porta escurecida no fundo.
     const glm::vec3 door(0.018f, 0.018f, 0.017f);
     opaque_.appendBox({0.0f, 1.38f, -9.93f}, {1.05f, 2.36f, 0.025f}, door, Materials::Metal);
     opaque_.appendBox({0.0f, 1.38f, -9.905f}, {0.82f, 2.08f, 0.018f}, door, Materials::Grime);
@@ -160,7 +159,7 @@ void Train::addCeiling() {
     const glm::vec3 beamColor(0.04f, 0.04f, 0.038f);
     const glm::vec3 lampColor(0.85f, 0.65f, 0.35f);
 
-    // Vigas transversais discretas (substituindo as antigas que faziam o "quadro")
+    // Vigas transversais discretas
     for (float z : {2.8f, 0.2f, -2.4f, -5.0f, -7.6f}) {
         opaque_.appendBox({0.0f, 3.16f, z}, {3.75f, 0.04f, 0.06f}, beamColor, Materials::Metal);
     }
@@ -170,7 +169,7 @@ void Train::addCeiling() {
         opaque_.appendBox({x, 3.16f, -2.5f}, {0.08f, 0.04f, 15.0f}, beamColor, Materials::Metal);
     }
 
-    // Luminárias (lâmpadas)
+    // Lâmpadas
     for (float z : LightZ) {
         opaque_.appendBox({0.0f, 3.14f, z}, {0.55f, 0.04f, 0.9f}, lampColor, Materials::Emissive);
     }

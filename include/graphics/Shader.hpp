@@ -14,6 +14,7 @@ inline std::string shaderPath(const std::string& fileName) {
     return std::string(SHADER_DIR) + "/" + fileName;
 }
 
+// Interface para carregar, vincular e enviar uniforms a um programa GLSL.
 class Shader {
 public:
     Shader(const std::string& vertexPath, const std::string& fragmentPath);

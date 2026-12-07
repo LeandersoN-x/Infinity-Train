@@ -9,6 +9,7 @@ Lighting::Lighting(std::vector<glm::vec3> positions)
     update(0.0f, 0.5f);
 }
 
+// Calcula a oscilação das lâmpadas e envia posições e cores ao shader
 void Lighting::update(float time, float tunnelGlow) {
     intensity_ = 0.72f + 0.38f * tunnelGlow;
     const glm::vec3 base(1.0f, 0.82f, 0.58f);
@@ -25,8 +26,8 @@ void Lighting::update(float time, float tunnelGlow) {
             flicker *= 0.72f;
         }
 
-        // Luzes distantes tornam-se progressivamente mais fracas.
-        // Uma das lâmpadas permanece quase apagada, criando uma falha silenciosa.
+        // Luzes distantes tornam-se progressivamente mais fracas
+        // Uma das lâmpadas permanece quase apagada propositalmente
         const float deadLamp = (i == 4) ? 0.14f : 1.0f;
         const float guideLamp = (i == 2) ? 1.35f : 1.0f;
         const float distanceFalloff = 1.0f - static_cast<float>(i) * 0.018f;
@@ -38,6 +39,6 @@ void Lighting::apply(const Shader& shader) const {
     shader.setVec3Array("lightPos", positions_);
     shader.setVec3Array("lightColor", colors_);
     shader.setFloat("lightAttenuation", 0.22f);
-    // Ambiente mínimo para manter silhuetas, mas com luz difusa suficiente.
+    // Ambiente mínimo para manter silhuetas
     shader.setFloat("ambientLevel", 0.075f + 0.055f * intensity_);
 }

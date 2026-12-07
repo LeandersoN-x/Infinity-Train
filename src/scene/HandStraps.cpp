@@ -8,6 +8,7 @@
 
 namespace HandStraps {
 
+// Monta trilhos metálicos, presilhas e alças de borracha ao longo do vagão.
 void addRailsAndStraps(MeshData& mesh) {
     const glm::vec3 metal(0.13f, 0.13f, 0.12f);
     const glm::vec3 strapColor(0.66f, 0.65f, 0.62f);
@@ -31,7 +32,6 @@ void addRailsAndStraps(MeshData& mesh) {
                                        Materials::Metal);
 
             // Pequeno círculo de fita, pendurado diretamente no trilho.
-            // Altura e largura próximas a 20 cm no modelo da cena.
             constexpr int segments = 36;
             std::vector<glm::vec3> points;
             points.reserve(static_cast<std::size_t>(segments));
@@ -51,7 +51,7 @@ void addRailsAndStraps(MeshData& mesh) {
                                           0.035f, 0.018f,
                                           strapColor, Materials::Fabric);
 
-            // Gargalo curto que liga o círculo ao presilha no teto.
+            // liga o círculo a presilha no teto.
             Primitives::appendCylinder(mesh,
                                        glm::vec3(x, 2.87f, z),
                                        glm::vec3(x, 2.94f, z),

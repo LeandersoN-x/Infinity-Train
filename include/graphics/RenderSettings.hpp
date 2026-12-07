@@ -20,3 +20,5 @@ struct RenderSettings {
     float gradeStrength = 0.42f;
     float ditherLevels = 32.0f;
 };
+
+// Valores que controlam resolução interna, neblina e color grading.

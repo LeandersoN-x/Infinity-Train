@@ -4,7 +4,7 @@
 #include "graphics/RenderSettings.hpp"
 #include "graphics/Shader.hpp"
 
-// Neblina por distância, aplicada a partir do depth buffer da cena.
+// Interface do passe de neblina baseado em distância e profundidade.
 class Fog {
 public:
     Fog();

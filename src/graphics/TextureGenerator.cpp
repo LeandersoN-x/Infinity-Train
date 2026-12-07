@@ -129,6 +129,7 @@ glm::vec3 shade(int material, float u, float v, const NoiseGenerator& n) {
 }
 } // namespace
 
+// Produz texturas procedurais organizadas em um atlas RGBA compartilhado.
 TextureImage createMaterialAtlas(unsigned int seed) {
     constexpr int Rows = (Materials::TileCount + Columns - 1) / Columns;
 

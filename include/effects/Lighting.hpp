@@ -8,7 +8,7 @@
 #include "graphics/Shader.hpp"
 #include "procedural/NoiseGenerator.hpp"
 
-// Luzes de teto com oscilação e intensidade modulada pelas regiões do túnel.
+// Interface das lâmpadas móveis e suas variações temporais.
 class Lighting {
 public:
     static constexpr std::size_t MaxLights = 6;

@@ -4,7 +4,7 @@
 #include "graphics/Renderer.hpp"
 #include "procedural/MeshGenerator.hpp"
 
-// Túnel externo: um segmento reutilizado, reposicionado a cada frame.
+// Interface do túnel externo repetido e animado.
 class Tunnel {
 public:
     static constexpr int SegmentCount = 6;

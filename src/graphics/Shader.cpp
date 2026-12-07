@@ -124,3 +124,5 @@ void Shader::setVec4Array(const std::string& name, const glm::vec4* values, int 
     }
     glUniform4fv(location(name + "[0]"), count, &values[0][0]);
 }
+
+// Carrega, compila, vincula shaders e aplica uniforms por nome.

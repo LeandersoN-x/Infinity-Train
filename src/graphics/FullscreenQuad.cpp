@@ -12,6 +12,7 @@ FullscreenQuad::~FullscreenQuad() {
     }
 }
 
+// Renderiza um triângulo que cobre toda a tela para passes de shader
 void FullscreenQuad::draw() const {
     glBindVertexArray(vao_);
     glDrawArrays(GL_TRIANGLES, 0, 3);

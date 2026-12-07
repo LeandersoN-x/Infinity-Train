@@ -80,6 +80,7 @@ void Renderer::releaseTargets() {
 }
 
 void Renderer::ensureTargets(int windowWidth, int windowHeight) {
+    // Redimensiona texturas e framebuffers somente quando necessário.
     windowWidth_ = windowWidth;
     windowHeight_ = windowHeight;
 
@@ -114,6 +115,8 @@ void Renderer::ensureTargets(int windowWidth, int windowHeight) {
 }
 
 void Renderer::beginFrame(int windowWidth, int windowHeight, float time) {
+    // Renderiza opacos e transparências em textura antes dos passes finais
+
     ensureTargets(windowWidth, windowHeight);
 
     glBindFramebuffer(GL_FRAMEBUFFER, sceneFbo_);
@@ -157,6 +160,8 @@ void Renderer::drawTransparent(const GpuMesh& mesh, const glm::mat4& model) {
 }
 
 void Renderer::endFrame(float time) {
+    // Aplica neblina em FBO próprio e devolve a imagem final à tela
+
     glDisable(GL_DEPTH_TEST);
     glDisable(GL_BLEND);
 

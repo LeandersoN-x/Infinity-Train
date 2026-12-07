@@ -4,7 +4,7 @@
 
 namespace Seats {
 
-// Bancos longitudinais com base, pedestais, módulos de assento, encostos e divisórias.
+// Bancos
 void addBenches(MeshData& mesh);
 
 }

@@ -5,6 +5,7 @@
 
 namespace TextureGenerator {
 
+// Interface da imagem procedural usada como atlas de materiais.
 struct TextureImage {
     int width = 0;
     int height = 0;

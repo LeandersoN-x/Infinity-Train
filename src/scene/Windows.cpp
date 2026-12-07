@@ -15,15 +15,12 @@ void addSideWall(MeshData& opaque, MeshData& glass, float x) {
     opaque.appendBox({x, 0.55f, -2.5f}, {0.16f, 1.10f, 15.0f}, lowerColor, Materials::Metal);
     opaque.appendBox({x, 2.90f, -2.5f}, {0.16f, 0.60f, 15.0f}, wallColor, Materials::WallPaint);
 
-    // Painel lateral sem divisões vazadas, mais próximo do vagão da referência.
     glass.appendBox({x, 1.825f, -2.5f}, {0.025f, 1.25f, 14.35f}, glassColor, Materials::Glass);
 
-    // Estruturas finas apenas nas extremidades dos painéis e no limite do vagão.
     for (float z : {4.05f, -9.05f}) {
         opaque.appendBox({x, 1.82f, z}, {0.055f, 1.55f, 0.075f}, frameColor, Materials::Metal);
     }
 
-    // Gotas, riscos e marcas secas distribuídas sobre o vidro.
     const float sideInset = x > 0.0f ? x - 0.018f : x + 0.018f;
     for (int i = 0; i < 9; ++i) {
         const float z = 3.55f - i * 1.48f;
@@ -33,7 +30,6 @@ void addSideWall(MeshData& opaque, MeshData& glass, float x) {
                          glm::vec3(0.025f, 0.028f, 0.027f), Materials::Grime);
     }
 
-    // Rachaduras ramificadas e respingos assimétricos em dois painéis distantes.
     for (float z : {-3.6f, -7.2f}) {
         opaque.appendBox({sideInset, 1.88f, z},
                          {0.010f, 0.006f, 0.30f},
@@ -56,5 +52,7 @@ void addSideWalls(MeshData& opaque, MeshData& glass) {
     addSideWall(opaque, glass, -2.02f);
     addSideWall(opaque, glass, 2.02f);
 }
+
+// Constrói paredes laterais, molduras e superfícies transparentes de vidro.
 
 }

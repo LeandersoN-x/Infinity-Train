@@ -4,6 +4,7 @@
 
 #include "procedural/MeshGenerator.hpp"
 
+// Interface da malha armazenada nos buffers OpenGL.
 // Encapsula VAO, VBO e EBO de uma malha. Os buffers são liberados no destrutor.
 class GpuMesh {
 public:

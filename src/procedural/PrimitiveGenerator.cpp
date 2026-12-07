@@ -6,6 +6,8 @@
 
 namespace Primitives {
 
+// Gera cilindros, tiras curvas e elipsoides como malhas indexadas.
+
 void appendCylinder(MeshData& mesh,
                     const glm::vec3& start,
                     const glm::vec3& end,

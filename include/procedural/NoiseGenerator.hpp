@@ -1,6 +1,7 @@
 #pragma once
 
-// Value noise e FBM tileáveis, determinísticos a partir de uma semente.
+// Interface de noise determinístico para texturas e animação.
+// Value noise e FBM(Fractional Brownian Motion) tileáveis, determinísticos a partir de uma semente.
 class NoiseGenerator {
 public:
     explicit NoiseGenerator(unsigned int seed = 1u);

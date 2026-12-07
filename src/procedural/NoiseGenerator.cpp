@@ -65,3 +65,5 @@ float NoiseGenerator::tiledFbm(float u, float v, int periodX, int periodY, int o
 float NoiseGenerator::noise1D(float t) const {
     return valueNoise(t, 0.0f, 1 << 20, 1);
 }
+
+// Implementa hash, value noise e FBM repetível por período.

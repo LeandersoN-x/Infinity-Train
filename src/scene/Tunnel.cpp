@@ -40,16 +40,16 @@ void Tunnel::draw(Renderer& renderer) const {
     }
 }
 
+// Repete segmentos do túnel e anima iluminação e deslocamento pela cena.
 void Tunnel::appendSegment(MeshData& mesh) {
     constexpr float L = SegmentLength;
 
-    // Fundo do túnel quase invisível (era 0.07 / 0.06 / 0.05)
+    // Fundo do túnel
     mesh.appendBox({0.0f, -0.55f, L * 0.5f}, {9.0f, 0.5f, L}, glm::vec3(0.01f), Materials::Concrete);
     for (float side : {-1.0f, 1.0f}) {
         mesh.appendBox({side * 4.6f, 2.0f, L * 0.5f}, {0.6f, 4.4f, L}, glm::vec3(0.01f), Materials::Concrete);
     }
     mesh.appendBox({0.0f, 4.7f, L * 0.5f}, {9.0f, 0.6f, L}, glm::vec3(0.01f), Materials::Concrete);
-    // Pilares enferrujados
     for (float z : {0.5f, 4.5f}) {
         for (float side : {-1.0f, 1.0f}) {
             mesh.appendBox({side * 2.75f, 2.0f, z}, {0.36f, 4.4f, 0.46f},
@@ -71,7 +71,7 @@ void Tunnel::appendSegment(MeshData& mesh) {
                                    0.16f, 8, glm::vec3(0.10f), Materials::Metal);
     }
 
-    // Luminária emissiva do túnel — luz amarelada fraca
+    // Lâmpada
     mesh.appendBox({0.0f, 4.36f, L * 0.5f}, {1.2f, 0.08f, 0.6f},
                    glm::vec3(0.85f, 0.65f, 0.30f), Materials::Emissive);
 }

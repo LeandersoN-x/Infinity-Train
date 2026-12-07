@@ -14,6 +14,7 @@ void GpuMesh::release() {
     indexCount_ = 0;
 }
 
+// Envia vértices e índices para GPU e controla VAO, VBO e EBO
 void GpuMesh::upload(const MeshData& mesh) {
     release();
     indexCount_ = static_cast<GLsizei>(mesh.indices.size());

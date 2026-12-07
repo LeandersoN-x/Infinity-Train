@@ -1,5 +1,6 @@
 #pragma once
 
+// VAO mínimo usado para executar passes GLSL sobre toda a tela.
 class FullscreenQuad {
 public:
     FullscreenQuad();

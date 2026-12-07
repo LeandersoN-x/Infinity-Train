@@ -9,6 +9,7 @@ Fog::Fog()
     shader_.setInt("sceneDepth", 1);
 }
 
+// Aplica neblina baseada na profundidade usando textura de cor e depth buffer
 void Fog::apply(const FullscreenQuad& quad,
                 unsigned int sceneColor,
                 unsigned int sceneDepth,

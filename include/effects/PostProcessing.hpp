@@ -6,7 +6,7 @@
 #include "graphics/RenderSettings.hpp"
 #include "graphics/Shader.hpp"
 
-// Granulação, vinheta, color grading, saturação e dithering ordenado.
+// Interface dos ajustes finais aplicados sobre a imagem renderizada.
 class PostProcessing {
 public:
     PostProcessing();

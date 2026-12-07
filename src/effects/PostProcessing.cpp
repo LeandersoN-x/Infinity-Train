@@ -8,6 +8,7 @@ PostProcessing::PostProcessing()
     shader_.setInt("sourceTex", 0);
 }
 
+// Encaminha textura e parâmetros para o shader final da imagem
 void PostProcessing::apply(const FullscreenQuad& quad,
                            unsigned int source,
                            float time,

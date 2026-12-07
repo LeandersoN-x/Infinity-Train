@@ -23,3 +23,5 @@ struct MeshData {
                    const glm::vec3& color,
                    int material = 0);
 };
+
+// Estrutura CPU da malha e criação de caixas indexadas.

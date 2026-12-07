@@ -34,6 +34,8 @@ void processInput(GLFWwindow* window) {
 }
 
 int main() {
+// cria a janela, monta a cena e executa o ciclo de renderização.
+// inicializa uma janela OpenGL 3.3 core antes de carregar recursos da cena.
     glfwSetErrorCallback(glfwErrorCallback);
     glfwInitHint(GLFW_PLATFORM, GLFW_PLATFORM_X11);
 
@@ -71,7 +73,6 @@ int main() {
         return 1;
     }
 
-    // GLEW pode gerar GL_INVALID_ENUM ao inicializar em contexto core.
     glGetError();
 
     std::cout << "OpenGL: " << glGetString(GL_VERSION) << '\n';
@@ -80,6 +81,7 @@ int main() {
     glDisable(GL_CULL_FACE);
 
     try {
+        // RenderSettings define qualidade; Train/Tunnel fornecem malhas; Lighting usa a posição das lâmpadas.
         const RenderSettings settings;
         Renderer renderer(settings);
 
@@ -91,7 +93,7 @@ int main() {
 
         Lighting lighting(train.ceilingLights());
 
-        // Câmera baixa e central, próxima à altura dos olhos da referência.
+        // Câmera baixa e central.
         // O alvo é mais profundo para reforçar o corredor vazio e simétrico.
         const glm::vec3 cameraPosition(0.0f, 1.72f, 4.25f);
         const glm::vec3 cameraTarget(0.0f, 1.18f, -9.5f);
@@ -104,6 +106,7 @@ int main() {
         float elapsed = 0.0f;
 
         while (!glfwWindowShouldClose(window)) {
+            // Atualiza tempo e animações independentemente da taxa de quadros.
             processInput(window);
 
             int width = 0;

@@ -4,8 +4,7 @@
 
 namespace Windows {
 
-// Paredes laterais com molduras, montantes, peitoris e vidros.
-// Os vidros vão para 'glass', que é desenhada com transparência.
+// Interface das paredes laterais e superfícies de vidro.
 void addSideWalls(MeshData& opaque, MeshData& glass);
 
 }

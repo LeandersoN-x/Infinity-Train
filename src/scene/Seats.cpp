@@ -80,4 +80,6 @@ void addBenches(MeshData& mesh) {
     }
 }
 
+// Monta módulos de bancos, costuras, encostos e estrutura metálica.
+
 }
