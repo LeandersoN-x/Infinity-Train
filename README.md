@@ -8,9 +8,7 @@ O projeto apresenta um vagão abandonado modelado proceduralmente em C++ e OpenG
 
 ## Vídeo de demonstração
 
-> Insira aqui o vídeo ou GIF da aplicação em execução.
-
-<!-- Exemplo: <video src="demo.mp4" controls width="800"></video> -->
+[Vídeo de demonstração](https://github.com/user-attachments/assets/007d08ec-5cd6-4455-b779-1614df7c3b54)
 
 ## Dependências
 
