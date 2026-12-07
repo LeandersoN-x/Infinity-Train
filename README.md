@@ -1,10 +1,10 @@
 # Infinity Train
 
-Infinity Train é uma cena 3D de um vagão de trem deteriorado visto de dentro, cercado por um túnel escuro. O projeto combina iluminação instável, neblina e texturas gastas para reproduzir uma atmosfera abandonada e pouco iluminada.
+Implementação em OpenGL puro de uma cena 3D feita de um vagão de trem deteriorado visto de dentro, cercado por um túnel escuro. O projeto combina iluminação instável, neblina e texturas gastas para reproduzir uma atmosfera abandonada e pouco iluminada.
 
 ## O que foi implementado
 
-O projeto apresenta um vagão abandonado modelado proceduralmente em C++ e OpenGL, incluindo piso, teto, paredes, porta, pilares, luminárias, bancos laterais, costuras, trilhos, presilhas e alças suspensas. Foram criadas formas 3D por código, bem como um atlas de materiais com texturas procedurais de metal, tecido, vidro, piso, ferrugem, sujeira e desgaste. A renderização utiliza até seis lâmpadas animadas, neblina baseada em profundidade, transparência no vidro, segmentos móveis de túnel e pós-processamento com vinheta, granulação, poeira, bloom, aberração cromática e dithering.
+O projeto apresenta um vagão abandonado modelado proceduralmente em C++ e OpenGL, incluindo piso, teto, paredes, porta, pilares, luminárias, bancos laterais, costuras, trilhos, presilhas e alças suspensas. Foram criadas formas 3D por código, bem como um atlas de materiais com texturas procedurais de metal, tecido, vidro, piso, ferrugem, sujeira e desgaste. A renderização utiliza lâmpadas animadas, neblina baseada em profundidade, transparência no vidro, segmentos móveis de túnel e pós-processamento com vinheta, granulação, poeira, bloom, aberração cromática e dithering.
 
 ## Vídeo de demonstração
 
