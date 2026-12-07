@@ -33,4 +33,4 @@ cmake --build build -j
 
 ## Declaração de uso de ferramentas de IA
 
-Utilizei o GitHub Copilot com o modelo MAI Code 2 Flash para gerar e revisar partes do código C++ e dos shaders GLSL, criar comentários explicativos em arquivos do projeto, elaborar a documentação deste README e sugerir correções para erros de compilação. Os conteúdos gerados pela ferramenta foram revisados, ajustados e testados por mim durante a implementação.
+Utilizei o GitHub Copilot com o modelo MAI Code 2 Flash como apoio à escrita e revisão de código C++/OpenGL e shaders GLSL, com sugestões para depuração e revisão da documentação (README e CMake); em alguns trechos, o Copilot sugeriu código ou shaders que foram posteriormente revisados, adaptados e testados por mim. A definição do tema, a arquitetura geral do projeto, as decisões de renderização,etc são de minha autoria; não foram usadas engines gráficas ou bibliotecas que escondam o OpenGL, nem código de terceiros.
